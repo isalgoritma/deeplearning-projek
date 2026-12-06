@@ -1,0 +1,8 @@
+{
+  "arsitektur": "MobileNetV2",
+  "parameter": 2269513,
+  "ukuran_MB": 9.1,
+  "waktu_latih_detik": 1432.6,
+  "epoch_fase1": 15,
+  "epoch_fase2": 20
+}

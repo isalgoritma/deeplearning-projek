@@ -1,0 +1,8 @@
+{
+  "arsitektur": "ResNet50",
+  "parameter": 23606153,
+  "ukuran_MB": 94.4,
+  "waktu_latih_detik": 1138.5,
+  "epoch_fase1": 15,
+  "epoch_fase2": 7
+}

@@ -1,0 +1,23 @@
+{
+  "IMG": 224,
+  "LAST_CONV": {
+    "MobileNetV2": "out_relu",
+    "ResNet50": "conv5_block3_out"
+  },
+  "GROUP": {
+    "Food Organics": "Organik",
+    "Vegetation": "Organik",
+    "Cardboard": "Daur ulang",
+    "Paper": "Daur ulang",
+    "Plastic": "Daur ulang",
+    "Glass": "Daur ulang",
+    "Metal": "Daur ulang",
+    "Textile Trash": "Residu",
+    "Miscellaneous Trash": "Residu"
+  },
+  "group_names": [
+    "Organik",
+    "Daur ulang",
+    "Residu"
+  ]
+}

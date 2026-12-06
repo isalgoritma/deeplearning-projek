@@ -1,0 +1,3 @@
+Model,Akurasi,Macro-F1,Akurasi 3 kelompok,Macro-F1 3 kelompok,Parameter,Ukuran (MB),Waktu latih (menit),Inferensi (ms/citra),Epoch (fase1+fase2)
+MobileNetV2,0.8359,0.8411,0.9355,0.9147,2269513,9.1,23.9,8.35,15+20
+ResNet50,0.8443,0.8493,0.9439,0.9237,23606153,94.4,19.0,10.37,15+7
