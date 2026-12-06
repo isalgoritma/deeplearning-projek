@@ -69,11 +69,12 @@ with limit_col:
 with team_col:
     with st.container(border=True):
         st.subheader("Identitas kelompok")
-        st.caption("Proyek kuliah Deep Learning")
-        st.write("Kelompok: [nama kelompok]")
-        st.write("Anggota / NIM: [nama dan NIM]")
-        st.write("Program studi: [program studi]")
-        st.write("Dosen pengampu: [nama dosen]")
+        st.write("Kelompok: 2")
+        st.write(
+            "Anggota/NIM: Desi 3008, Heni 3013, Katryna 3029, Salsa 3032, "
+            "Angga 3062, Aulia 3074"
+        )
+        st.write("Program Studi: Informatika")
 
 st.success(
     "Untuk pembelajaran dan penelitian nonkomersial. Cantumkan atribusi dataset "
